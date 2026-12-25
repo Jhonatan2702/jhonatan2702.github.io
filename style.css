@@ -52,6 +52,19 @@ h3{font-size:22px;line-height:1.2}
 
 .itens.sigilo p{color:var(--pt)}
 
+/* formas de contratar */
+.caminhos{display:grid;gap:52px;margin-top:32px}
+.caminhos>div{display:flex;flex-direction:column}
+.caminhos h3{margin-top:22px}
+.caminhos h3+p{margin-top:8px;color:var(--cz)}
+.caminhos .botao{margin-top:20px}
+.caminhos h3+p{flex:1}
+.pecas p{display:grid;place-items:center;min-height:84px;padding:12px;border:3px solid var(--pt);border-radius:12px 12px 0 0;background:var(--pt);color:var(--br);font-size:20px;font-weight:700;text-align:center}
+.pecas.ideia p{border-style:dashed;border-bottom-style:none;background:none;color:var(--pt)}
+.pecas ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;padding-top:3px}
+.pecas li{display:grid;place-items:center;min-height:54px;padding:8px;background:var(--am);font-weight:700;line-height:1.2;text-align:center}
+.pecas li:nth-child(3){border-bottom-left-radius:12px}.pecas li:nth-child(4){border-bottom-right-radius:12px}
+
 /* dashboard de demonstração */
 .apoio{margin-top:12px;max-width:52ch}
 .painel{margin-top:28px;padding:clamp(18px,3vw,32px);border-radius:14px;background:var(--br);color:var(--pt)}
@@ -107,6 +120,7 @@ footer{padding:0 20px 36px;background:var(--pt);color:#b5b5b5;text-align:center;
 .cargos ul li::before{content:"";position:absolute;left:0;top:13px;width:9px;height:9px;background:var(--am)}
 
 @media(min-width:760px){
+ .caminhos{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
  .graficos{grid-template-columns:3fr 2fr;gap:48px}
  .conta{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
  .itens{grid-template-columns:repeat(3,minmax(0,1fr))}
