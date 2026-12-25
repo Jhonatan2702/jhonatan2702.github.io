@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
     <main>
@@ -52,6 +52,16 @@
             </div>
         </section>
 
+        <section class="faixa preto">
+            <h2>Sistemas que já criei</h2>
+            <ul class="itens telas">
+                <li><img src="Images/sistema-cobertura.webp" alt="Mapa da cidade com os bairros coloridos conforme a cobertura da equipe" width="769" height="615" loading="lazy"><h3>Mapa de cobertura</h3><p>Mostra em quais bairros a equipe atende e onde falta profissional.</p></li>
+                <li><img src="Images/sistema-cotacoes.webp" alt="Tela com cartões de cotações de fornecedores e botões para editar, encerrar e analisar" width="814" height="651" loading="lazy"><h3>Cotação com fornecedores</h3><p>Abre, encerra e analisa as cotações de compra em um só lugar.</p></li>
+                <li><img src="Images/sistema-custos.webp" alt="Tela de monitoramento da variação de custo em tempo real" width="710" height="568" loading="lazy"><h3>Variação de custo</h3><p>Avisa quando o custo de um produto sobe, compara margens e recomenda o preço.</p></li>
+            </ul>
+            <a class="botao mais" href="experiencias.html"><span class="barras" aria-hidden="true"><i></i><i></i><i></i></span>Ver todos os projetos</a>
+        </section>
+
         <section class="faixa branco">
             <h2>O que eu faço</h2>
             <ul class="itens">
@@ -61,24 +71,51 @@
             </ul>
         </section>
 
-        <section class="faixa amarelo">
-            <h2>Clientes atendidos</h2>
-            <ul class="logos">
-                <li class="escuro"><img src="Images/cliente-jr-suplementos.webp" alt="JR Suplementos" width="320" height="293" loading="lazy"></li>
-                <li><img src="Images/cliente-r-center.webp" alt="R Center Supermercados" width="168" height="185" loading="lazy"></li>
-                <li><img src="Images/cliente-rede-construir.webp" alt="Rede Construir" width="216" height="50" loading="lazy"></li>
-                <li><img src="Images/cliente-baratao-curio.webp" alt="Baratão Curió" width="205" height="205" loading="lazy"></li>
-                <li class="escuro"><img src="Images/cliente-super-ocara-center.webp" alt="Super Ocara Center" width="217" height="44" loading="lazy"></li>
-                <li><img src="Images/cliente-jurema.webp" alt="Jurema Supermercado" width="177" height="94" loading="lazy"></li>
-                <li><img src="Images/cliente-imperio-feminino.webp" alt="Império Feminino" width="320" height="213" loading="lazy"></li>
-                <li><img src="Images/cliente-oseias-importados.webp" alt="Oséias Importados" width="320" height="315" loading="lazy"></li>
-                <li><img src="Images/cliente-nipan.webp" alt="Nipan Mix Alimentos" width="183" height="100" loading="lazy"></li>
-            </ul>
+        <section class="faixa preto">
+            <h2>Teste um dashboard agora</h2>
+            <p class="apoio">Escolha uma loja ou toque em um mês. Tudo se atualiza na hora.</p>
+            <div class="painel">
+                <div class="filtros" id="d-lojas" role="group" aria-label="Loja"></div>
+                <div class="numeros" aria-live="polite">
+                    <p>Vendas<strong id="d-total"></strong></p>
+                    <p>Meta atingida<strong id="d-meta"></strong></p>
+                </div>
+                <div class="graficos">
+                    <div><h3>Vendas por mês <small>(R$ mil)</small></h3><div class="meses" id="d-meses"></div></div>
+                    <div><h3>Por categoria <small id="d-periodo"></small></h3><ul class="cats" id="d-cats"></ul></div>
+                </div>
+                <p class="nota">Demonstração com dados fictícios.</p>
+            </div>
+        </section>
+
+        <section class="faixa amarelo conta">
+            <div>
+                <h2>Quanto tempo sua equipe perde?</h2>
+                <p class="apoio">Pense em planilhas copiadas à mão, relatórios refeitos e conferências repetidas.</p>
+                <label for="c-pessoas">Quem faz tarefa repetitiva <output id="c-pessoas-v" for="c-pessoas"></output></label>
+                <input type="range" id="c-pessoas" min="1" max="20" value="2">
+                <label for="c-horas">Tempo de cada um por semana <output id="c-horas-v" for="c-horas"></output></label>
+                <input type="range" id="c-horas" min="1" max="40" value="5">
+            </div>
+            <div>
+                <p aria-live="polite"><strong id="c-ano"></strong> por ano, ou <span id="c-dias"></span> dias de trabalho de 8 horas.</p>
+                <p>Cortando metade, como no meu projeto de <a href="experiencias.html#projetos">automação de processos</a>, você recupera <b id="c-metade"></b>. O ganho real depende de cada tarefa.</p>
+                <a class="botao forte" id="c-zap" href="https://wa.me/5585992668304" target="_blank" rel="noopener"><span class="i whatsapp"></span>Enviar essa conta no WhatsApp</a>
+            </div>
         </section>
 
         <section class="faixa branco">
             <h2>Ferramentas que uso</h2>
             <ul class="lista"><li>Python</li><li>Power BI</li><li>SQL Server</li><li>Postgres</li><li>ETL</li><li>Excel</li><li>Macros</li><li>HTML</li></ul>
+        </section>
+
+        <section id="sigilo" class="faixa amarelo">
+            <h2>Os dados da sua empresa ficam em sigilo</h2>
+            <ul class="itens sigilo">
+                <li><h3>Nada é exposto</h3><p>Não divulgo dados dos clientes. As telas deste site aparecem sem o nome da empresa e com as informações confidenciais ocultadas.</p></li>
+                <li><h3>Respeito à LGPD</h3><p>Dados pessoais são tratados conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e usados só para o serviço combinado.</p></li>
+                <li><h3>Neste site</h3><p>Não há cadastro nem formulário. A conta da calculadora só chega a mim se você enviar pelo WhatsApp.</p></li>
+            </ul>
         </section>
 
         <section class="faixa preto fim">
@@ -87,5 +124,6 @@
         </section>
     </main>
     <footer>© Jhonatan Oliveira</footer>
+    <script src="interativo.js?v=1"></script>
 </body>
 </html>

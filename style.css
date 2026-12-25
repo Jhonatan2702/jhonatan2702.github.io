@@ -47,11 +47,44 @@ h3{font-size:22px;line-height:1.2}
 .itens a{display:inline-block;padding:12px 0;margin-top:4px;font-weight:700;text-underline-offset:4px}
 .preto .itens a{color:var(--am)}
 
-/* clientes */
-.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
-.logos li{display:grid;place-items:center;height:104px;padding:14px;border-radius:10px;background:var(--br)}
-.logos li.escuro{background:var(--pt)}
-.logos img{width:auto;height:auto;max-width:100%;max-height:76px}
+.telas img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:top;margin-bottom:16px;border:1px solid #cfcfcf;border-radius:10px}
+.mais{max-width:440px;margin-top:36px}
+
+.itens.sigilo p{color:var(--pt)}
+
+/* dashboard de demonstração */
+.apoio{margin-top:12px;max-width:52ch}
+.painel{margin-top:28px;padding:clamp(18px,3vw,32px);border-radius:14px;background:var(--br);color:var(--pt)}
+.painel button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.painel button:focus-visible{outline:3px solid var(--pt);outline-offset:2px}
+.filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-width:460px}
+.filtros button{min-height:44px;padding:0 4px;border:2px solid var(--pt);border-radius:8px;font-size:15px;font-weight:700}
+.filtros button[aria-pressed=true]{background:var(--pt);color:var(--br)}
+.numeros{display:flex;flex-wrap:wrap;gap:14px 44px;margin-top:22px}
+.numeros strong{display:block;font-size:clamp(28px,4.5vw,42px);font-weight:800;line-height:1.1}
+.graficos{display:grid;gap:32px;margin-top:26px}
+.graficos h3{font-size:17px}
+small{font-size:14px;font-weight:400;color:var(--cz)}
+.meses{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:12px}
+.meses button{display:grid;gap:4px;padding:4px 0;font-size:14px;text-align:center}
+.meses button span{display:flex;align-items:flex-end;justify-content:center;height:150px}
+.meses i{width:76%;background:var(--am);transition:height .3s}
+.meses button:hover i,.meses button[aria-pressed=true] i{background:var(--pt)}
+.meses .apagado i{background:#d9d9d9}
+.cats{display:grid;gap:14px;margin-top:16px}
+.cats li{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:15px}
+.cats div{grid-column:1/-1;height:14px;background:#eee}
+.cats i{display:block;height:100%;background:var(--am);transition:width .3s}
+.nota{margin-top:22px;font-size:14px;color:var(--cz)}
+
+/* calculadora */
+.conta{display:grid;gap:32px}
+.conta label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin-top:24px;font-weight:600}
+.conta output{font-weight:800}
+.conta input{display:block;width:100%;height:44px;margin:0;accent-color:var(--pt);cursor:pointer}
+.conta p+p{margin-top:14px}
+.conta strong{display:block;font-size:clamp(44px,8vw,72px);font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.05}
+.conta .botao{max-width:440px;margin-top:22px}
 
 .lista{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-size:clamp(22px,3vw,30px);font-weight:700}
 .fim{display:grid;gap:22px;justify-items:start}
@@ -74,8 +107,9 @@ footer{padding:0 20px 36px;background:var(--pt);color:#b5b5b5;text-align:center;
 .cargos ul li::before{content:"";position:absolute;left:0;top:13px;width:9px;height:9px;background:var(--am)}
 
 @media(min-width:760px){
+ .graficos{grid-template-columns:3fr 2fr;gap:48px}
+ .conta{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
  .itens{grid-template-columns:repeat(3,minmax(0,1fr))}
- .logos li{height:128px}.logos img{max-height:92px}
  .cargos>li{display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px}
 }
 @media(min-width:900px){
@@ -84,4 +118,4 @@ footer{padding:0 20px 36px;background:var(--pt);color:#b5b5b5;text-align:center;
  .frase{margin-left:0;font-size:19px}
  .redes{justify-content:flex-start}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao,.meses i,.cats i{transition:none}}
